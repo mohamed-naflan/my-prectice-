@@ -14,9 +14,9 @@ router.get("/", async (req, res) => {
 
 router.post("/", async (req, res) => {
 
-    const {student_name,email,course_id}= req.body;
+    const {student_name,email,age,course_id}= req.body;
 
-const result = await pool.query (`INSERT INTO project_students (student_name,email,course_id) VALUES ($1,$2,$3) RETURNING *`,[student_name,email,course_id]);
+const result = await pool.query (`INSERT INTO project_students (student_name,email,age,course_id) VALUES ($1,$2,$3,$4) RETURNING *`,[student_name,email,age,course_id]);
 
   res.status(201).json({
     message: "Student added successfully",
