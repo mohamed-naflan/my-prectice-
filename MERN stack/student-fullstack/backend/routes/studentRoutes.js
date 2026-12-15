@@ -12,6 +12,7 @@ router.get("/", async (req, res) => {
 });
 
 
+//Post student
 router.post("/", async (req, res) => {
 
     const {student_name,email,age,course_id}= req.body;
@@ -48,11 +49,27 @@ const result = await pool.query (`INSERT INTO project_students (student_name,ema
          }
          res.status(200).json({
           message: "Student updated successfully",student: result.rows[0] });
-
+       
 
     });
 
-
-           
   
+  //dlt student
+
+   router.delete("/:id", async (req, res) => {
+    const {id} =req.params;
+
+    const result= await pool.query(`DELETE FROM project_students
+       WHERE student_id=$1 `,[id]);
+       
+  if (result.rowCount === 0) {
+    return res.status(404).json({message:"student not found"});
+  };
+
+
+    
+
+  res.status(200).json({message:"student deleted successfully"});
+   });
+
 export default router;
