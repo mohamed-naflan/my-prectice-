@@ -54,7 +54,7 @@ const result = await pool.query (`INSERT INTO project_students (student_name,ema
     });
 
   
-  //dlt student
+  //DELETE STUDENT
 
    router.delete("/:id", async (req, res) => {
     const {id} =req.params;
