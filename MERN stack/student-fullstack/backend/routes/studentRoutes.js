@@ -1,19 +1,23 @@
 import  express from "express";
 import pool from "../config/db.js";
+import validatestudent from "../middleware/validatestudent.js";
+
 
 const router = express.Router();
 
 router.get("/", async (req, res) => {
-    const result = await pool.query
-    ("SELECT * FROM project_students ORDER BY student_id");
-
+  const {search=" "}= req.query
+  const result= await pool.query
+  (`SELECT * FROM project_students WHERE student_name ILIKE $1
+    ORDER BY student_id`,[`%${search}%`]);
 
     res.status(200).json(result.rows);
+  
 });
 
 
 //Post student
-router.post("/", async (req, res) => {
+router.post("/", validatestudent, async (req, res) => {
 
     const {student_name,email,age,course_id}= req.body;
 
@@ -29,7 +33,7 @@ const result = await pool.query (`INSERT INTO project_students (student_name,ema
 
 
     //UPDATE STUDENT
-    router.put("/:id", async (req, res) => {
+    router.put("/:id", validatestudent, async (req, res) => {
       const {id} = req.params;
       const {student_name,email,age,course_id} = req.body;
 
@@ -56,7 +60,7 @@ const result = await pool.query (`INSERT INTO project_students (student_name,ema
   
   //DELETE STUDENT
 
-   router.delete("/:id", async (req, res) => {
+   router.delete("/:id", validatestudent, async (req, res) => {
     const {id} =req.params;
 
     const result= await pool.query(`DELETE FROM project_students
