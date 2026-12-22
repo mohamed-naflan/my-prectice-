@@ -71,4 +71,4 @@ const validatestudent =(req,res,next)=>
 };
 
 
-export default validatestudent;
+export default validatestudent; 
