@@ -1,21 +1,80 @@
-import StudentInfo from "./components/StudentInfo.jsx";
-function App(){
-    retutn (
-        <>
-        <StudentInfo
-        name="Raja"
-        age={22}
-        course="SE"
-        />
+// import StudentInfo from "./components/StudentInfo.jsx";
+// function App(){
+//     retutn (
+//         <>
+//         <StudentInfo
+//         name="Raja"
+//         age={22}
+//         course="SE"
+//         />
         
-        <StudentInfo
-        name="Kumar"
-        age={20}
-        course="IT"
-        />
-        </>
+//         <StudentInfo
+//         name="Kumar"
+//         age={20}
+//         course="IT"
+//         />
+//         </>
 
-    );
-}
+//     );
+// }
 
-export default StudentInfo;
+// export default StudentInfo;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import { useState } from "react";
+// function App (){
+//     const[isLoggedIn,setIsLoggedIn]=useState(false);
+
+//     return (
+//         <>
+//         {
+//             isLoggedIn? (
+//                 <h1>wellcome to dash</h1>
+
+//             ) :
+//             (<h1>Please login</h1>)
+//         }
+//         <button onClick={()=>setIsLoggedIn (v=>!v)}> {isLoggedIn? "Logout": "Login"} </button>
+//        </>
+    
+//  );
+
+// }
+
+//  export default App;
+
+
+
+
+//list rendering
+
+// function App() {
+//     const students=[
+//         {id:1,name:"Raja"},
+//         {id:2,name:"kuruvi"},
+//         {id:3,name:"Raslan"},
+//         {id:4,name:"mohamed"}
+//     ];
+
+
+//     return (
+//         <>
+//         <h1>Student list</h1>
+//         {students.map( student => (<p key={student.id}>{student.name}</p>))}
+//         </>
+//     );
+// }
+
+// export default App;
