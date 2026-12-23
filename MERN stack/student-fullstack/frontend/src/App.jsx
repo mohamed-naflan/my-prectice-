@@ -84,30 +84,30 @@
 
 //controlled compnent
 
-import { useState } from "react";
+// import { useState } from "react";
 
-function App(){
-     const [name,setName]=useState("");
-     function handlesubmit(event){
-        event.preventDefault ();
-        alert(`student name:${name}`);
+// function App(){
+//      const [name,setName]=useState("");
+//      function handlesubmit(event){
+//         event.preventDefault ();
+//         alert(`student name:${name}`);
 
-     }
-     return(
-        <form onSubmit={handlesubmit}>
-            <label>student Name</label>
-            <input type="text"
-            value={name}
-            onChange={event=>setName(event.target.value)}
-            required/>
+//      }
+//      return(
+//         <form onSubmit={handlesubmit}>
+//             <label>student Name</label>
+//             <input type="text"
+//             value={name}
+//             onChange={event=>setName(event.target.value)}
+//             required/>
               
-              <button type="submit">
-                Submit
-              </button>
-          </form>
+//               <button type="submit">
+//                 Submit
+//               </button>
+//           </form>
         
 
-     );
-}
+//      );
+// }
 
- export default App;
+//  export default App;
