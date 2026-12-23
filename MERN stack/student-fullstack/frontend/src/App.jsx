@@ -111,3 +111,47 @@
 // }
 
 //  export default App;
+
+
+
+
+
+
+//react router
+
+import { Routes,Route,Link } from "react-router";
+
+function Home(){
+    return <h1>Home Page</h1>;
+
+}
+
+function Student(){
+    return<h1>Student Page</h1>;
+}
+
+function About(){
+    return<h1>About Page</h1>;
+}
+
+function App(){
+    return(
+      <>
+      <nav>
+        <Link to ="/">Home</Link>
+        {"|"}
+        <Link to ="/students">Students</Link>
+        {"|"}
+        <Link to ="/About">About</Link>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home/>}/>
+        <Route path="/students" element={<Student/>}/>
+        <Route path="/About" element={<About/>}/>
+      </Routes>
+      </>
+
+    );
+}
+
+export default App;
