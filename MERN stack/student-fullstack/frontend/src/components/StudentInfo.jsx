@@ -9,22 +9,22 @@
 // }
 // export default StudentInfo;
 
-import { useState } from "react";
+// import { useState } from "react";
 
 
-export{useState} from "react";
+// export{useState} from "react";
 
-function App (){
-    const[count,setcount]=useState(0);
+// function App (){
+//     const[count,setcount]=useState(0);
 
-    return(
-        <>
-        <h1>Count:{count}</h1>
-        <button onClick={()=> setcount(c=>c+1)}> Increase</button>
-        <button onClick={()=> setcount(c=>c+1)}>Descrease</button>
-        
-        </>
-    )
+//     return(
+//         <>
+//         <h1>Count:{count}</h1>
+//         <button onClick={()=> setcount(c=>c+1)}> Increase</button>
+//         <button onClick={()=> setcount(c=>c+1)}>Descrease</button>
+
+//         </>
+//     )
     
     
-}
+// }
