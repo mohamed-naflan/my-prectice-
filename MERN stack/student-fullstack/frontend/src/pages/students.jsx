@@ -1,5 +1,8 @@
 import { useState } from "react";
+import apiRequest from "../services/api";
 
+
+//ADD student Function
 function Students() {
   const [students, setStudents] = useState([
     { id: 1, name: "raja", age: 22 },
@@ -39,6 +42,8 @@ function Students() {
     setAge("");
   }
 
+
+  //Delete  student function
   function deleteStudent(id) {
     setStudents(previousStudents =>
       previousStudents.filter(student => student.id !== id)
