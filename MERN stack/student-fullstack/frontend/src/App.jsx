@@ -58,7 +58,7 @@
 
 
 
-//list rendering
+// //list rendering
 
 // function App() {
 //     const students=[
@@ -82,7 +82,7 @@
 
 
 
-//controlled compnent
+// //controlled compnent
 
 // import { useState } from "react";
 
@@ -119,51 +119,66 @@
 
 //react router
 
-// import { Routes,Route,Link } from "react-router";
+import { Routes,Route,Link } from "react-router";
+import Students from "./pages/students.jsx";
+
+
+const API_URL=import.meta.env.VITE_API_URL;
 
 
 
-// function Home(){
-//     return <h1>Home Page</h1>;
+function Home(){
+    return <h1>Home Page</h1>;
 
-// }
 
-// function Student(){
-//     return<h1>Student Page</h1>;
-// }
+}
+
+function Student(){
+    return<h1>Student Page</h1>;
+}
+
+
+
+
+
 
 // function About(){
 //     return<h1>About Page</h1>;
 // }
 
-// function App(){
-//     return(
-//       <>
-//       <nav>
-//         <Link to ="/">Home</Link>
-//         {"|"}
-//         <Link to ="/students">Students</Link>
-//         {"|"}
-//         <Link to ="/About">About</Link>
-//       </nav>
-//       <Routes>
-//         <Route path="/" element={<Home/>}/>
-//         <Route path="/students" element={<Student/>}/>
-//         <Route path="/About" element={<About/>}/>
-//       </Routes>
-//       </>
+function App(){
+    return(
+      <>
+      <nav>
+        <Link to ="/">Home</Link>
+        {"|"}
+        <Link to ="/students">Students</Link>
+        {"|"}
+        <Link to ="/About">About</Link>
+      </nav>
+      <p>Backend API:{API_URL}</p>
+      <Routes>
+        <Route path="/" element={<Home/>}/>
+        <Route path="/students" element={<Students/>}/>
+        <Route path="/about" element={<about/>}/>
+      </Routes>
+      </>
 
-//     );
-// }
-
-// export default App;
-
-import Students from "./pages/students.jsx";
-
-function App() {
-  return (
-    <Students />
-  );
+    );
 }
 
-export default App;                                                                                  
+export default App;
+
+
+
+
+// //mini projecct
+// import Students from "./pages/students.jsx";
+
+// function App() {
+//   return (
+//     <Students />
+//   );
+// }
+
+// export default App;                                                                                  
