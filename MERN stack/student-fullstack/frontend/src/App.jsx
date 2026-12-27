@@ -138,8 +138,7 @@ function Student(){
 }
 
 
-
-
+ 
 
 
 // function About(){
@@ -148,7 +147,7 @@ function Student(){
 
 function App(){
     return(
-      <>
+      <>  
       <nav>
         <Link to ="/">Home</Link>
         {"|"}
