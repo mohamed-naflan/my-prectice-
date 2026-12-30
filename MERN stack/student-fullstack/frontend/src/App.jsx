@@ -141,9 +141,9 @@ function Student(){
  
 
 
-// function About(){
-//     return<h1>About Page</h1>;
-// }
+ function About(){
+    return<h1>About Page</h1>;
+}
 
 function App(){
     return(
@@ -154,13 +154,16 @@ function App(){
         <Link to ="/students">Students</Link>
         {"|"}
         <Link to ="/About">About</Link>
+        {"|"}
+        <Link to ="/course">Course</Link>
       </nav>
-      <p>Backend API:{API_URL}</p>
+     <p>Backend API:{API_URL}</p>
       <Routes>
         <Route path="/" element={<Home/>}/>
         <Route path="/students" element={<Students/>}/>
-        <Route path="/about" element={<about/>}/>
-      </Routes>
+        <Route path="/about" element={<about/>}/> 
+        <Route path="/course" element={<course/>}/>
+        </Routes>
       </>
 
     );
@@ -171,7 +174,7 @@ export default App;
 
 
 
-// //mini projecct
+//mini projecct
 // import Students from "./pages/students.jsx";
 
 // function App() {
@@ -180,4 +183,4 @@ export default App;
 //   );
 // }
 
-// export default App;                                                                                  
+// export default App;                                                                                       

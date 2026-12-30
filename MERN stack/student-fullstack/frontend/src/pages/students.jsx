@@ -11,7 +11,20 @@ function Students() {
   ]);
 
   const [name, setName] = useState("");
-  const [age, setAge] = useState("");
+  const [age, setAge] = useState("");        
+
+
+  async function getStudents(){
+    try{
+      const data = await apiRequest("/students");
+      console.log(data);
+    }
+    catch(error){
+      console.log(error.message);
+    }
+    
+  }
+
 
   function addStudent(event) {
     event.preventDefault();
@@ -53,6 +66,7 @@ function Students() {
   return (
     <div>
       <h1>Student Management System</h1>
+      <button onClick={getStudents}>Get Students</button>
 
       <form onSubmit={addStudent}>
         <input
