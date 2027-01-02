@@ -122,6 +122,7 @@
 import { Routes,Route,Link } from "react-router";
 import Students from "./pages/students.jsx";
 import Login from "./pages/login.jsx";
+import Navbar from "./components/Navbar";
 
 
 const API_URL=import.meta.env.VITE_API_URL;

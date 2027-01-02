@@ -9,8 +9,8 @@ function Login(){
     function handleLogin(event){
         event.preventDefault();
 
-        console.log("Email",email);
-        console.log("Password",password);
+        console.log("Email:",email);
+        console.log("Password:",password);
 
     }
     return(
