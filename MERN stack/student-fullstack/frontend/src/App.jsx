@@ -123,17 +123,12 @@ import { Routes,Route,Link } from "react-router";
 import Students from "./pages/students.jsx";
 import Login from "./pages/login.jsx";
 import Navbar from "./components/Navbar";
+import Home from "./components/Home.jsx";
 
 
 const API_URL=import.meta.env.VITE_API_URL;
 
-
-
-function Home(){
-    return <h1>Home Page</h1>;
-
-
-}
+<Route path="/" element={<Home />} />
 
 function Student(){
     return<h1>Student Page</h1>;
@@ -142,23 +137,31 @@ function Student(){
 
  
 
-
  function About(){
     return<h1>About Page</h1>;
 }
 
+
+function Course(){
+    return<h1>Course Page</h1>;
+}
+
+
+
 function App(){
     return(
       <>  
-      <nav>
+      <Navbar />
+      <nav className="nav-links">
+
         <Link to ="/">Home</Link>
-        {"|"}
+        
         <Link to ="/students">Students</Link>
-        {"|"}
+        
         <Link to ="/About">About</Link>
-        {"|"}
+       
         <Link to ="/course">Course</Link>
-        {"|"}
+       
         <Link to ="/login">Login</Link>
       </nav>
 {/* 

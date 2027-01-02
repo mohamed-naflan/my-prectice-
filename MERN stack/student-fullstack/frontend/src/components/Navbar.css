@@ -1,6 +1,6 @@
-/* .navbar {
+.navbar {
     background-color: #0f172a;
-    color: white;
+    color: rgb(216, 43, 43);
     padding: 20px;
     text-align: center;
     border-radius: 8px;
@@ -11,4 +11,39 @@
     font-size: 28px;
     font-family: Arial, sans-serif;
     letter-spacing: 1px;
-} */
+}
+
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #1e293b;
+    padding: 15px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo svg {
+    color: #38bdf8;
+}
+
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #019bdd;
+}
