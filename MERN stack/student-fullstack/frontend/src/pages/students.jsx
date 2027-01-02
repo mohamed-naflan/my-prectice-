@@ -7,7 +7,9 @@ function Students() {
   const [students, setStudents] = useState([
     { id: 1, name: "raja", age: 22 },
     { id: 2, name: "kumar", age: 20 },
-    { id: 3, name: "ahamed", age: 19 }
+    { id: 3, name: "ahamed", age: 19 },
+    { id: 4, name: "suresh", age: 21 },
+    { id: 5, name: "Raslan", age: 23 }
   ]);
 
   const [name, setName] = useState("");

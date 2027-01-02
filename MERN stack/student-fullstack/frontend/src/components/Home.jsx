@@ -39,7 +39,7 @@ function Home() {
                 </div>
 
                 <div className="dashboard-card">
-                    <h2>10</h2>
+                    <h2>05</h2>
                     <p>Active Students</p>
                 </div>
 
